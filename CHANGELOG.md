@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.1 Statechart and workflow updates
+
+Cursor baseline: [0.15.42](https://github.com/cursor/plugins/tree/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack). [PR #182](https://github.com/arjitj2/open-pstack/pull/182). Release tag `v1.18.1`.
+
+Statechart routes eligible incoming arrows through parent states and reports SANY line and column errors. How and Why use condensed shared instructions with configured roles and evidence limits preserved. Changed grounding steps trace source directly. Arena prefers a known different model vendor within the saved pool and reports actual recovery and diversity. Sharpen and Reflect retain scoped experiments, owner choices and durable findings. Cursor model defaults, effort and speed changes remain excluded. The public orchestration interface and README remain unchanged.
+
 ## 1.18.0 allows distinct-model fallbacks within a provider
 
 Cursor baseline: [0.15.36](https://github.com/cursor/plugins/tree/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack). [PR #180](https://github.com/arjitj2/open-pstack/pull/180). Release tag `v1.18.0`.

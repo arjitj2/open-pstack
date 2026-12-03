@@ -687,9 +687,17 @@
       "subject": "feat(pstack): make Orchestrate agentic and delete the orch scripts (#1043)",
       "reason": "Adapt live-head report freshness, evidence-based worker supervision and retry-by-cause under the saved provider policy. Retain the public orch CLI, stores and tests, parent Git ownership, exact model settings and existing review gates. Cursor Project/store mechanisms, raw cloud/model selectors, owner Git writes, CLI deletions, version literals and guide-only prose remain excluded. Both real hosts passed bounded checkpoint and controlled-process fixtures. Real provider-agent cancellation and automatic selection remain unverified.",
       "evidence": "https://github.com/arjitj2/open-pstack/pull/179"
+    },
+    {
+      "commit": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
+      "date": "2026-11-14",
+      "status": "adapted",
+      "subject": "feat(pstack): new default models, one-file why and how, statechart fixes, sharpen and reflect text (#1236)",
+      "reason": "Adopt Statechart parent-entry arrows and SANY line/column diagnostics with existing port type and macOS test adaptations. Condense How/Why while retaining configured lanes, native source discovery, terminal evidence, confidence and coverage limits. Adapt direct grounding, Sharpen experiments and neutral Reflect examples. Prefer Arena judges by known model vendor within the saved pool, preserving exact attempts, efforts, recovery and spending. Exclude Cursor model defaults, effort/speed changes, assignment migration and role retirement, generated adapters, Benny, guide/README content and literal version bumps. Both native hosts exercised bounded changed workflows; unavailable provider routes and same-vendor judgment limits remain explicit in PR182. Preserve the public orchestration interface and all previous decisions.",
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/182"
     }
   ],
-  "reviewed_through": "c742dd61706fbacc1b95f1a20b7b988cf096ce6c",
+  "reviewed_through": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
   "schema": 1,
   "source": {
     "path": "pstack/",
