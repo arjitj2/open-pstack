@@ -15,7 +15,7 @@ Work in a scratch folder outside the repo. Write a TLA+ spec and its config. The
 <skill dir>/scripts/statechart SPEC.tla [--config FILE] [--view FILE] [--out DIR]
 ```
 
-`scripts/statechart.ts` is TypeScript, so run it with a runtime that can execute TypeScript.
+`scripts/statechart.ts` is TypeScript, so run it with a runtime that can execute TypeScript. `scripts/statechart` is a POSIX shell script that picks one. On native Windows, run `node --disable-warning=ExperimentalWarning <skill dir>/scripts/statechart.ts` with Node 22.18 to 22.x, or Node 23.6 or later.
 
 Set `TLA2TOOLS` to a tla2tools.jar path to skip provisioning, and `JAVA` to a Java 11 or later binary when the `java` on PATH is wrong. Without `TLA2TOOLS`, the first run installs tla2tools and a Temurin JDK with mise, which needs the network and a mise installation.
 
