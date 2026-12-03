@@ -10,15 +10,17 @@ This page records the current Cursor baseline and the maintainer procedure for r
 | --- | --- |
 | Repository | `https://github.com/cursor/plugins.git` |
 | Path | `pstack/` |
-| Commit | `bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7` |
-| Upstream version | `0.15.42` |
-| open-pstack version | `1.18.1` |
+| Commit | `2f87c854fe3e2fcda44ca86b46ede35aad3c46b7` |
+| Upstream version | `0.15.43` |
+| open-pstack version | `1.18.2` |
 
 The table records the packaged version on `main` and the Cursor content it incorporates, minus the exclusions below. Detecting or reviewing a newer Cursor commit does not advance this baseline. Cursor's version identifies the imported content. The open-pstack version identifies the cross-harness package, and its numbers are independent of Cursor and Eric's port.
 
-The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ bf0c7cd8](https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
+The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ 2f87c854](https://github.com/cursor/plugins/blob/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
 
 ## Upstream-only exclusions
+
+- The `2f87c854` adaptation keeps shared worker briefs, shorter architecture, principle and writing guidance, and durable Reflect filtering. The full Architect Arena and three native Reflect reviewers plus synthesizer remain. Saved roles, efforts, recovery and spending limits remain. Parent dispatch, Git ownership, public CLI and review gates remain. Raw Opus-first defaults, speed and effort caps, worker authority overrides, mandatory ready PRs, workflow removals, generated adapters and README content remain excluded.
 
 - The `bf0c7cd8` catch-up condenses How and Why into shared instructions while preserving configured explorer/explainer and native evidence roles. Direct tracing replaces mandatory How handoffs in the changed grounding steps. Arena prefers a known different model vendor within the saved pool and records actual descriptors after recovery. Cursor default-family, effort, speed, assignment-migration and role-removal changes remain excluded. Cursor guide, generated adapter, Benny, README and literal version edits stay upstream. Statechart parent-entry routing and SANY line/column diagnostics are retained with the existing port type and macOS process-test adaptations.
 

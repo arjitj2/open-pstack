@@ -30,7 +30,7 @@ multi_agent = true
 
 Without it, record the unavailable native route from explicit host metadata and consult the same saved fallback policy. If no approved continuation is available, the lane is a named dropout. Independent external lanes still run, and the parent records the reduced provider count. Never collapse a panel into a sequential single-model pass, and never substitute a lane outside the saved chain and `# fallback` policy in `provider-dispatch.md`.
 
-Before every native `spawn_agent`, run `pstack-worker-contract prepare --parent codex --provider codex --route native --mode <read-only|isolated-write> --contract legacy` and prepend its `instructions` to the task prompt. This supplies the same parent-owned Git and handoff rule as the external runner. It is guidance only; native full-access tools are not confined by it. A strict capability request returns unsupported and stops the assignment.
+Before every native `spawn_agent`, run `pstack-worker-contract prepare --parent codex --provider codex --route native --mode <read-only|isolated-write> --contract legacy` and prepend its `instructions` to the task prompt, followed by the full text of `poteto-mode/worker.md` and then the task. This supplies the same parent-owned Git and handoff rule as the external runner. It is guidance only; native full-access tools are not confined by it. A strict capability request returns unsupported and stops the assignment.
 
 ## Subagent policy
 
@@ -40,7 +40,7 @@ poteto-mode's Subagents section sets Claude-specific defaults (`subagent_type: "
 - `spawn_agent` calls already run concurrently with your turn, so `run_in_background: true` has no separate flag. Issue the dispatch and continue.
 - There is no `comment-sicko` subagent type either. The **no-comments** skill spawns it on Claude Code; on Codex dispatch a `spawn_agent` whose instructions tell it to read `agents/comment-sicko.md` in full first.
 - Claude Code runs every subagent on this machine, so the **swarm** skill's workers and the fan-out playbooks (`orchestrate`, `autopilot-full`, `autopilot-stack`) isolate writers with worktrees. The same holds on Codex.
-- Keep the rest of the policy unchanged. Pass file pointers not inlined context, give each worker its own worktree or branch when they write, review every subagent's diff yourself.
+- Keep the rest of the policy unchanged. Pass file pointers not inlined context (the copied `worker.md` brief is the one exception), give each worker its own worktree or branch when they write, review every subagent's diff yourself.
 
 ## Models and providers
 
