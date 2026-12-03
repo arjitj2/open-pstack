@@ -727,9 +727,25 @@
       "subject": "fix(pstack): run /statechart on native Windows and read TLC's \\r\\n line ends (#1292)",
       "reason": "Adapt Statechart CRLF parsing, runtime guidance and shell-independent worker cleanup. Keep host invocation names, explicit Java/TLC overrides and the existing port test adaptations. Real installed Codex and Claude checks found the modeled bug with identical LF/CRLF chart and report bytes; helper cleanup checks and the407-test suite passed with the real engine enabled. CRLF translation is a labeled transport fixture, not native Windows taskkill or PID-reuse proof. Saved provider policy and public CLI remain.",
       "evidence": "https://github.com/arjitj2/open-pstack/pull/195"
+    },
+    {
+      "commit": "2dd5c0ccc5b207dc23a69759871a35954082cbf7",
+      "date": "2026-11-23",
+      "status": "adapted",
+      "subject": "feat(pstack): add /reframe to learn the expert words for what you're building (#1324)",
+      "reason": "Adapt the shared manual Reframe skill and help entry. Preserve raw-source grounding,8-12 ranked terms, checked citations,2-3 neighboring fields with analogy limits, omitted concerns and rewritten description. Add Codex manual metadata and registered host names; no implementation or routing change. README proposal stays outside the repository pending approval; Cursor guide and literal versions stay upstream.",
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/198"
+    },
+    {
+      "commit": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
+      "date": "2026-11-23",
+      "status": "adapted",
+      "subject": "feat(pstack): have /reframe list the problems a vague description could be (#1326)",
+      "reason": "Adapt Reframe ambiguity handling: list plausible problems and distinguishing signs, then justify the likely frame before terminology. Both exact-package native hosts exercised bounded source-grounded cases, real HTTP citation checks and separate help handoffs. Native expansion, citation quality, setup-context and unverified-production limits remain explicit in the review. README follow-up is not applied.",
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/198"
     }
   ],
-  "reviewed_through": "0b46ec399d55f2829e88822998f53b84944837d3",
+  "reviewed_through": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
   "schema": 1,
   "source": {
     "path": "pstack/",

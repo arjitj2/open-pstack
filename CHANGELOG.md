@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.4 adds manual Reframe
+
+Cursor baseline: [0.15.48](https://github.com/cursor/plugins/tree/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack). [PR #198](https://github.com/arjitj2/open-pstack/pull/198). Release tag `v1.18.4`.
+
+Reframe starts from raw files and the user's words, distinguishes plausible problems, teaches ranked expert terms with checked sources, explains neighboring-field analogies and rewrites the description. It stays manual in both hosts. Poteto Help offers the Reframe handoff. Saved routing and existing interfaces remain. README additions await separate approval. Validation and bounded fixture limits are recorded in the linked review.
+
 ## 1.18.3 Statechart line endings and cleanup
 
 Cursor baseline: [0.15.46](https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack). [PR #195](https://github.com/arjitj2/open-pstack/pull/195). Release tag `v1.18.3`.

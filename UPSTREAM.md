@@ -10,15 +10,17 @@ This page records the current Cursor baseline and the maintainer procedure for r
 | --- | --- |
 | Repository | `https://github.com/cursor/plugins.git` |
 | Path | `pstack/` |
-| Commit | `0b46ec399d55f2829e88822998f53b84944837d3` |
-| Upstream version | `0.15.46` |
-| open-pstack version | `1.18.3` |
+| Commit | `9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc` |
+| Upstream version | `0.15.48` |
+| open-pstack version | `1.18.4` |
 
 The table records the packaged version on `main` and the Cursor content it incorporates, minus the exclusions below. Detecting or reviewing a newer Cursor commit does not advance this baseline. Cursor's version identifies the imported content. The open-pstack version identifies the cross-harness package, and its numbers are independent of Cursor and Eric's port.
 
-The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ 0b46ec39](https://github.com/cursor/plugins/blob/0b46ec399d55f2829e88822998f53b84944837d3/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
+The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ 9e278fe4](https://github.com/cursor/plugins/blob/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
 
 ## Upstream-only exclusions
+
+- The `2dd5c0cc` and `9e278fe4` Reframe changes retain manual invocation in both hosts, checked source links, raw-file grounding and ambiguity-first terminology. The shared help entry points to Reframe. Codex receives manual-only metadata, and the skill uses registered host invocation names. README additions remain unapproved outside the repository; Cursor guide and literal version changes stay upstream. Provider defaults and public interfaces remain.
 
 - The `0b46ec39` adaptation imports Statechart CRLF parsing and shell-independent process cleanup. Both hosts retain their invocation names and tool overrides. The Gemini model defaults and automatic saved-model and effort migrations from `e58dd043` and `dd24b670` remain excluded. Provider-qualified choices and independent numbering remain. Native Windows execution is not verified by the macOS host tests.
 
