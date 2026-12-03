@@ -10,15 +10,17 @@ This page records the current Cursor baseline and the maintainer procedure for r
 | --- | --- |
 | Repository | `https://github.com/cursor/plugins.git` |
 | Path | `pstack/` |
-| Commit | `c742dd61706fbacc1b95f1a20b7b988cf096ce6c` |
-| Upstream version | `0.15.36` |
+| Commit | `bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7` |
+| Upstream version | `0.15.42` |
 | open-pstack version | `1.18.1` |
 
 The table records the packaged version on `main` and the Cursor content it incorporates, minus the exclusions below. Detecting or reviewing a newer Cursor commit does not advance this baseline. Cursor's version identifies the imported content. The open-pstack version identifies the cross-harness package, and its numbers are independent of Cursor and Eric's port.
 
-The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ c742dd6](https://github.com/cursor/plugins/blob/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
+The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ bf0c7cd8](https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
 
 ## Upstream-only exclusions
+
+- The `bf0c7cd8` catch-up condenses How and Why into shared instructions while preserving configured explorer/explainer and native evidence roles. Direct tracing replaces mandatory How handoffs in the changed grounding steps. Arena prefers a known different model vendor within the saved pool and records actual descriptors after recovery. Cursor default-family, effort, speed, assignment-migration and role-removal changes remain excluded. Cursor guide, generated adapter, Benny, README and literal version edits stay upstream. Statechart parent-entry routing and SANY line/column diagnostics are retained with the existing port type and macOS process-test adaptations.
 
 - Commits `799151d` and `6fecddb` add and relocate `make-bot-ui`. It depends on Cursor routines, webhook events, and UI primitives that Claude Code and Codex do not share.
 - Four `disable-model-invocation: true` lines from `73f8be4` are not applied to `how`, `why`, `unslop`, or `typescript-best-practices`. Poteto-mode invokes those skills by name, and the flag blocks that route on Claude Code.
