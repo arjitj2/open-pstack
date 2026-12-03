@@ -703,9 +703,33 @@
       "subject": "feat(pstack): shorter skill texts, worker.md, and Opus-first routing capped at xhigh (#1249)",
       "reason": "Adapt the shared inline worker brief under existing ownership, permission, draft and verification gates. Condense Architect, fourteen principles and writing guidance; pass durable Reflect criteria to the retained three native reviewers and synthesizer. Prefer another vendor only through approved saved routes. Preserve all roles, exact models, efforts, recovery, spending, public CLI, templates and diagnostic/invariant contracts. Exclude raw Opus-first defaults, speed and effort caps, solo-Architect bypass, mandatory ready PRs, worker routing/Git authority, destructive workflow reductions, generated adapters and unapproved README content. Both real hosts exercised bounded changed workflows; original fixture failures, inherited Devin trust restriction, nonparallel Codex Reflect observations and supplied/imported-artifact limits remain explicit in PR191.",
       "evidence": "https://github.com/arjitj2/open-pstack/pull/191"
+    },
+    {
+      "commit": "e58dd043600587dbaf58ba315e7f2b38373eeb43",
+      "date": "2026-11-19",
+      "status": "excluded",
+      "subject": "chore(pstack): route the Gemini seat to Gemini 4 Neon (#1283)",
+      "reason": "Exclude Cursor Gemini default changes and automatic panel model migration. Preserve provider-qualified defaults, exact saved choices and efforts. Harness fallback mappings, literal upstream versions and unapproved README edits remain upstream.",
+      "evidence": "https://github.com/arjitj2/open-pstack/issues/194"
+    },
+    {
+      "commit": "dd24b6707267cd89c6621c4efc6fa91a1d0666ec",
+      "date": "2026-11-19",
+      "status": "excluded",
+      "subject": "chore(pstack): run the Gemini panel seat at gemini-4-neon-xhigh (#1284)",
+      "reason": "Exclude automatic Gemini high-to-xhigh migration and panel budget retargeting. Saved descriptors and efforts remain exact; no nearest-family or inherited substitution is added. Keep portable defaults and independent versions.",
+      "evidence": "https://github.com/arjitj2/open-pstack/issues/194"
+    },
+    {
+      "commit": "0b46ec399d55f2829e88822998f53b84944837d3",
+      "date": "2026-11-19",
+      "status": "adapted",
+      "subject": "fix(pstack): run /statechart on native Windows and read TLC's \\r\\n line ends (#1292)",
+      "reason": "Adapt Statechart CRLF parsing, runtime guidance and shell-independent worker cleanup. Keep host invocation names, explicit Java/TLC overrides and the existing port test adaptations. Real installed Codex and Claude checks found the modeled bug with identical LF/CRLF chart and report bytes; helper cleanup checks and the407-test suite passed with the real engine enabled. CRLF translation is a labeled transport fixture, not native Windows taskkill or PID-reuse proof. Saved provider policy and public CLI remain.",
+      "evidence": "https://github.com/arjitj2/open-pstack/issues/194"
     }
   ],
-  "reviewed_through": "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7",
+  "reviewed_through": "0b46ec399d55f2829e88822998f53b84944837d3",
   "schema": 1,
   "source": {
     "path": "pstack/",
