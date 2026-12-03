@@ -734,7 +734,7 @@
       "status": "adapted",
       "subject": "feat(pstack): add /reframe to learn the expert words for what you're building (#1324)",
       "reason": "Adapt the shared manual Reframe skill and help entry. Preserve raw-source grounding,8-12 ranked terms, checked citations,2-3 neighboring fields with analogy limits, omitted concerns and rewritten description. Add Codex manual metadata and registered host names; no implementation or routing change. README proposal stays outside the repository pending approval; Cursor guide and literal versions stay upstream.",
-      "evidence": "https://github.com/arjitj2/open-pstack/issues/197"
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/198"
     },
     {
       "commit": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
@@ -742,7 +742,7 @@
       "status": "adapted",
       "subject": "feat(pstack): have /reframe list the problems a vague description could be (#1326)",
       "reason": "Adapt Reframe ambiguity handling: list plausible problems and distinguishing signs, then justify the likely frame before terminology. Both exact-package native hosts exercised bounded source-grounded cases, real HTTP citation checks and separate help handoffs. Native expansion, citation quality, setup-context and unverified-production limits remain explicit in the review. README follow-up is not applied.",
-      "evidence": "https://github.com/arjitj2/open-pstack/issues/197"
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/198"
     }
   ],
   "reviewed_through": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
