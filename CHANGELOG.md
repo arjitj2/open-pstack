@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.2 candidate: worker briefs and shorter guidance
+
+Cursor baseline: [0.15.42](https://github.com/cursor/plugins/tree/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack). Related: [issue #190](https://github.com/arjitj2/open-pstack/issues/190).
+
+This candidate adapts the portable intent of Cursor 0.15.43. It adds a shared worker brief and shortens architecture, reflection, principle and writing guidance. Saved models, efforts, recovery, review gates and public interfaces remain supported. The incorporated baseline stays at 0.15.42 until required validation passes. This entry does not record a published release.
+
 ## 1.18.1 Statechart and workflow updates
 
 Cursor baseline: [0.15.42](https://github.com/cursor/plugins/tree/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack). [PR #182](https://github.com/arjitj2/open-pstack/pull/182). Release tag `v1.18.1`.

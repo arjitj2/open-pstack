@@ -63,7 +63,7 @@ Correct the log, not the story. The audit never edits or removes a row, even an 
 
 ## Cross-model review of the trail
 
-Before handing back, spawn a subagent on a different model family from the one that did the work. Self-review is not a substitute. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky.
+Before handing back, spawn a subagent on another vendor's model than the one that did the work. Fable, Opus, and Sonnet share a vendor. Self-review is not a substitute. Take the reviewer only from descriptors the current pstack model sheet saves, or from the calling skill's documented route, and dispatch it through [`provider-dispatch.md`](../poteto-mode/references/provider-dispatch.md) with its saved chain unchanged. Never skip a configured primary, change an effort, or add a model to manufacture diversity. If only a same-vendor or unknown-vendor model can run, use it and report the limit. When several models wrote the work, name the authors the reviewer is separate from and those it is not. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. Not a redo of the work, a scan for what's suboptimal or risky.
 
 - Decisions logged with weak or absent evidence.
 - Verification steps skipped or claimed without proof in the transcript.
