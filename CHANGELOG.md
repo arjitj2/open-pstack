@@ -4,11 +4,11 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
-## 1.18.2 candidate: worker briefs and shorter guidance
+## 1.18.2 worker briefs and shorter guidance
 
-Cursor baseline: [0.15.42](https://github.com/cursor/plugins/tree/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack). Related: [issue #190](https://github.com/arjitj2/open-pstack/issues/190).
+Cursor baseline: [0.15.43](https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack). [PR #191](https://github.com/arjitj2/open-pstack/pull/191). Tag [v1.18.2](https://github.com/arjitj2/open-pstack/releases/tag/v1.18.2).
 
-This candidate adapts the portable intent of Cursor 0.15.43. It adds a shared worker brief and shortens architecture, reflection, principle and writing guidance. Saved models, efforts, recovery, review gates and public interfaces remain supported. The incorporated baseline stays at 0.15.42 until required validation passes. This entry does not record a published release.
+Delegated tasks receive a shared worker brief after the ownership contract. Architecture, fourteen principles and writing guidance use shorter instructions. Reflect passes durable, decision-changing criteria to its three native reviewers and synthesizer. Another-vendor review preferences stay within approved routes. Saved model choices, efforts, recovery, spending, parent Git ownership and public interfaces remain supported. Cursor default migrations, effort caps, solo-Architect bypass, worker authority overrides and README changes remain excluded. Validation, inherited timing and Devin trust failures, and bounded native evidence limits are recorded in the PR.
 
 ## 1.18.1 Statechart and workflow updates
 

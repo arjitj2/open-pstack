@@ -695,9 +695,17 @@
       "subject": "feat(pstack): new default models, one-file why and how, statechart fixes, sharpen and reflect text (#1236)",
       "reason": "Adopt Statechart parent-entry arrows and SANY line/column diagnostics with existing port type and macOS test adaptations. Condense How/Why while retaining configured lanes, native source discovery, terminal evidence, confidence and coverage limits. Adapt direct grounding, Sharpen experiments and neutral Reflect examples. Prefer Arena judges by known model vendor within the saved pool, preserving exact attempts, efforts, recovery and spending. Exclude Cursor model defaults, effort/speed changes, assignment migration and role retirement, generated adapters, Benny, guide/README content and literal version bumps. Both native hosts exercised bounded changed workflows; unavailable provider routes and same-vendor judgment limits remain explicit in PR182. Preserve the public orchestration interface and all previous decisions.",
       "evidence": "https://github.com/arjitj2/open-pstack/pull/182"
+    },
+    {
+      "commit": "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7",
+      "date": "2026-11-16",
+      "status": "adapted",
+      "subject": "feat(pstack): shorter skill texts, worker.md, and Opus-first routing capped at xhigh (#1249)",
+      "reason": "Adapt the shared inline worker brief under existing ownership, permission, draft and verification gates. Condense Architect, fourteen principles and writing guidance; pass durable Reflect criteria to the retained three native reviewers and synthesizer. Prefer another vendor only through approved saved routes. Preserve all roles, exact models, efforts, recovery, spending, public CLI, templates and diagnostic/invariant contracts. Exclude raw Opus-first defaults, speed and effort caps, solo-Architect bypass, mandatory ready PRs, worker routing/Git authority, destructive workflow reductions, generated adapters and unapproved README content. Both real hosts exercised bounded changed workflows; original fixture failures, inherited Devin trust restriction, nonparallel Codex Reflect observations and supplied/imported-artifact limits remain explicit in PR191.",
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/191"
     }
   ],
-  "reviewed_through": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
+  "reviewed_through": "2f87c854fe3e2fcda44ca86b46ede35aad3c46b7",
   "schema": 1,
   "source": {
     "path": "pstack/",
