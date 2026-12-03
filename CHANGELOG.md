@@ -6,9 +6,9 @@ Entries describe package versions. Published release checkpoints have tag links;
 
 ## 1.18.4 adds manual Reframe
 
-Cursor baseline: [0.15.46](https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack). [Issue #197](https://github.com/arjitj2/open-pstack/issues/197). Release tag `v1.18.4`.
+Cursor baseline: [0.15.48](https://github.com/cursor/plugins/tree/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack). [Issue #197](https://github.com/arjitj2/open-pstack/issues/197). Release tag `v1.18.4`.
 
-The candidate adds a manual Reframe skill for precise terminology, checked citations, neighboring-field analogies and a rewritten description. It first distinguishes plausible problems when the description is ambiguous. Validation and baseline advancement remain pending. Saved routing and existing interfaces remain.
+Reframe starts from raw files and the user's words, distinguishes plausible problems, teaches ranked expert terms with checked sources, explains neighboring-field analogies and rewrites the description. It stays manual in both hosts. Poteto Help offers the Reframe handoff. Saved routing and existing interfaces remain. README additions await separate approval. Validation and bounded fixture limits are recorded in the linked review.
 
 ## 1.18.3 Statechart line endings and cleanup
 
