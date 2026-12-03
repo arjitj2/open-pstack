@@ -6,7 +6,7 @@ Entries describe package versions. Published release checkpoints have tag links;
 
 ## 1.18.3 Statechart line endings and cleanup
 
-Cursor baseline: [0.15.46](https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack). [Issue #194](https://github.com/arjitj2/open-pstack/issues/194). Release tag `v1.18.3`.
+Cursor baseline: [0.15.46](https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack). [PR #195](https://github.com/arjitj2/open-pstack/pull/195). Release tag `v1.18.3`.
 
 Statechart reads CRLF output without losing broken-rule names and uses shell-independent process cleanup. Both hosts retain their invocation names and explicit tool overrides. Saved models and efforts remain. Cursor's Gemini defaults and automatic migrations remain excluded. Validation and native Windows evidence limits are recorded in the linked review.
 
