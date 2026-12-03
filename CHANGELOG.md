@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.3 Statechart line endings and cleanup
+
+Cursor baseline: [0.15.43](https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack). [Issue #194](https://github.com/arjitj2/open-pstack/issues/194). Release tag `v1.18.3`.
+
+The candidate adds Statechart CRLF parsing and shell-independent process cleanup from Cursor 0.15.46. Validation and baseline advancement are pending. Saved models and efforts remain. Gemini defaults and automatic migrations remain excluded.
+
 ## 1.18.2 worker briefs and shorter guidance
 
 Cursor baseline: [0.15.43](https://github.com/cursor/plugins/tree/2f87c854fe3e2fcda44ca86b46ede35aad3c46b7/pstack). [PR #191](https://github.com/arjitj2/open-pstack/pull/191). Tag [v1.18.2](https://github.com/arjitj2/open-pstack/releases/tag/v1.18.2).
