@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.4 adds manual Reframe
+
+Cursor baseline: [0.15.46](https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack). [Issue #197](https://github.com/arjitj2/open-pstack/issues/197). Release tag `v1.18.4`.
+
+The candidate adds a manual Reframe skill for precise terminology, checked citations, neighboring-field analogies and a rewritten description. It first distinguishes plausible problems when the description is ambiguous. Validation and baseline advancement remain pending. Saved routing and existing interfaces remain.
+
 ## 1.18.3 Statechart line endings and cleanup
 
 Cursor baseline: [0.15.46](https://github.com/cursor/plugins/tree/0b46ec399d55f2829e88822998f53b84944837d3/pstack). [PR #195](https://github.com/arjitj2/open-pstack/pull/195). Release tag `v1.18.3`.

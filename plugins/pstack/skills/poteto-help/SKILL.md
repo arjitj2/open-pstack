@@ -67,6 +67,7 @@ The default answer is `poteto-mode`, which runs most of the others when its step
 | The user wants to | Skill |
 |---|---|
 | Do any non-trivial task with rigor | [`poteto-mode`](../poteto-mode/SKILL.md) |
+| Learn the expert words for what they're building, distinguish plausible problems, check cited sources and rewrite the description | [`/reframe`](../reframe/SKILL.md) |
 | Know how code works now, or where new code should live | [`how`](../how/SKILL.md) |
 | Know why code is shaped this way, or where a number came from | [`why`](../why/SKILL.md) |
 | Understand a change or subsystem, explained plainly | [`teach`](../teach/SKILL.md) |
