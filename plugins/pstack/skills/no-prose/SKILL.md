@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Audit unstructured agent-facing text in scope, replace enforceable rules with executable code, types, lints, or tests, and keep only prose that proves its value under blinded ablation.
 
-Scope defaults to the repository root, or to the directories and files the caller names. Respect repository and user edit boundaries; protected files and policy remain until their owner authorizes changes.
+Scope defaults to the repository root, or to the directories and files the caller names. Respect repository and user edit boundaries; protected files and policy remain until their owner authorizes changes. Mandatory permissions, spending, routing and ownership policy is not prose under test; keep it even when a smaller arm ties.
 
 ## 1. Inventory and classify
 
@@ -42,5 +42,5 @@ Follow the [Eval playbook](../poteto-mode/playbooks/eval.md) of the **poteto-mod
 
 1. Report the scorecard across Conditions A, B, and C with medians, replicate spreads, probe pass rates, and byte sizes before and after.
 2. List every doc and skill that was never opened, every leak or blinding defect found in transcripts or artifacts, and every case where extra text helped or hurt.
-3. Delete every doc, rule, or skill that fails the pre-registered prune rule. Never rationalize keeping prose that missed the bar.
+3. Among eligible in-scope prose under test, delete every doc, rule, or skill that fails the pre-registered prune rule. Never rationalize keeping prose that missed the bar.
 4. Convert every recurring failure mode seen across replicates into a test, type, or lint instead of adding new prose.
