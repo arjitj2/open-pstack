@@ -6,6 +6,7 @@ Swap in the real paths, skills, and done checks. Informal wording works. Recipes
 
 - `/in-your-own-words <long or messy ask>`
 - `/pstack:sharpen <your task>` in Claude Code, or `$pstack:sharpen <your task>` in Codex.
+- `pstack:reframe <what you're building, in your own words>`
 
 - `pstack:poteto-mode read <thread>. restate the underlying issue in your own words, in plain english.`
 - `pstack:poteto-mode investigate why <symptom>. give me what we know, what data you used, and your best hypotheses. don't change any code yet.`
@@ -34,6 +35,7 @@ Swap in the real paths, skills, and done checks. Informal wording works. Recipes
 
 ## Review and ship
 
+- `pstack:no-prose <dir or repo>` audits agent-facing Markdown, encodes enforceable claims and prunes remaining text by blinded ablation.
 - `pstack:interrogate the whole branch, but skeptically. don't change anything yet. no nitpicks unless it's a real bug or regression.` Read the dismissals too.
 - `pstack:create-formal-verification-skill prove <property> holds in <module>, even when <steps> interleave or retry.` The generated verifier reads TLA+ results with `pstack:statechart`. After merges or refactors in that code: `pstack:maintain-formal-verification-skill`.
 - `pstack:swarm check every package under <dir> against its check script. one worker per package. one report.`
