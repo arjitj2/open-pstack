@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.5 candidate Lean proof charts
+
+Cursor baseline remains [0.15.48](https://github.com/cursor/plugins/tree/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack) pending validation. Related [issue200](https://github.com/arjitj2/open-pstack/issues/200).
+
+The candidate adds optional Lean proof compilation, lemma and proof charts, trust findings and view controls while preserving TLA+ commands. Native validation and final source dispositions are pending. README remains unchanged.
+
 ## 1.18.4 adds manual Reframe
 
 Cursor baseline: [0.15.48](https://github.com/cursor/plugins/tree/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack). [PR #198](https://github.com/arjitj2/open-pstack/pull/198). Release tag `v1.18.4`.
