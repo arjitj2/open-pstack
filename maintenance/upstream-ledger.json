@@ -743,9 +743,25 @@
       "subject": "feat(pstack): have /reframe list the problems a vague description could be (#1326)",
       "reason": "Adapt Reframe ambiguity handling: list plausible problems and distinguishing signs, then justify the likely frame before terminology. Both exact-package native hosts exercised bounded source-grounded cases, real HTTP citation checks and separate help handoffs. Native expansion, citation quality, setup-context and unverified-production limits remain explicit in the review. README follow-up is not applied.",
       "evidence": "https://github.com/arjitj2/open-pstack/pull/198"
+    },
+    {
+      "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+      "date": "2026-11-28",
+      "status": "adapted",
+      "subject": "feat(pstack): add Lean 4 proof compilation to /statechart (#1366)",
+      "reason": "Adapt optional Lean4 proof compilation and charts while preserving TLA+ CLI and explicit Java/TLC overrides. Keep kernel-derived axioms, target-scoped findings, trust-preserving views, raw-tactic option and real compiler tests. Retain callable native host names; correct soft chart-budget and branch-view wording. README/guide and literal versions stay upstream. Both real hosts exercised exact final package; runtime/tool policy is unchanged.",
+      "evidence": "https://github.com/arjitj2/open-pstack/issues/200"
+    },
+    {
+      "commit": "eb55343ae3a4756eb49fee9367d1e870992414b4",
+      "date": "2026-11-30",
+      "status": "adapted",
+      "subject": "docs(pstack): tighten statechart skill prose (#1389)",
+      "reason": "Adapt condensed shared Statechart guidance and rendering reference while keeping callable Codex/Claude names, provisioning prerequisites, existing TLA semantics and explicit overrides. Clarify that finding paths may exceed chart budgets and custom branch/detail views replace default tactic text. Real final hosts retained all66 nodes/65 axioms and observed raw-tactic toggle. No README change.",
+      "evidence": "https://github.com/arjitj2/open-pstack/issues/200"
     }
   ],
-  "reviewed_through": "9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc",
+  "reviewed_through": "eb55343ae3a4756eb49fee9367d1e870992414b4",
   "schema": 1,
   "source": {
     "path": "pstack/",
