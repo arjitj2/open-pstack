@@ -750,7 +750,7 @@
       "status": "adapted",
       "subject": "feat(pstack): add Lean 4 proof compilation to /statechart (#1366)",
       "reason": "Adapt optional Lean4 proof compilation and charts while preserving TLA+ CLI and explicit Java/TLC overrides. Keep kernel-derived axioms, target-scoped findings, trust-preserving views, raw-tactic option and real compiler tests. Retain callable native host names; correct soft chart-budget and branch-view wording. README/guide and literal versions stay upstream. Both real hosts exercised exact final package; runtime/tool policy is unchanged.",
-      "evidence": "https://github.com/arjitj2/open-pstack/issues/200"
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/201"
     },
     {
       "commit": "eb55343ae3a4756eb49fee9367d1e870992414b4",
@@ -758,7 +758,7 @@
       "status": "adapted",
       "subject": "docs(pstack): tighten statechart skill prose (#1389)",
       "reason": "Adapt condensed shared Statechart guidance and rendering reference while keeping callable Codex/Claude names, provisioning prerequisites, existing TLA semantics and explicit overrides. Clarify that finding paths may exceed chart budgets and custom branch/detail views replace default tactic text. Real final hosts retained all66 nodes/65 axioms and observed raw-tactic toggle. No README change.",
-      "evidence": "https://github.com/arjitj2/open-pstack/issues/200"
+      "evidence": "https://github.com/arjitj2/open-pstack/pull/201"
     }
   ],
   "reviewed_through": "eb55343ae3a4756eb49fee9367d1e870992414b4",
