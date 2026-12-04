@@ -107,6 +107,7 @@ The default answer is `poteto-mode`, which runs most of the others when its step
 | Turn their own working habits into a personal mode skill | [`automate-me`](../automate-me/SKILL.md) |
 | Turn what a finished task taught into skill edits | [`reflect`](../reflect/SKILL.md) |
 | Stop agents from repeating the same mistakes in this repo | [`correct`](../correct/SKILL.md) |
+| Audit agent-facing prose, replace enforceable rules with code and checks, and prune the rest by blinded ablation | [`pstack:no-prose`](../no-prose/SKILL.md) |
 | Find their way around pstack | `poteto-help` |
 
 If a skill directory next to this one is missing from the table, read its frontmatter and route by its description. The `principle-*` directories are covered under principles below.
@@ -120,6 +121,8 @@ Close calls:
 - `recall` rebuilds context across recent sessions. `ketchup` is a manual, read-only catch-up for this chat since the last actual human message before invocation. Heartbeats and agent notifications do not reset its anchor. It reports pending human decisions and current status through available readers, using UI only with explicit authorization, and leaves queued work pending. Resuming one specific task or branch is the Session pickup playbook.
 - A PR-status request under `poteto-mode` runs the Babysit playbook. The bundled `babysit` skill is the standalone form of the same job outside a run.
 - `figure-it-out` designs one rigorous run. The Orchestrate playbook runs a program that spans days and many PRs. The Autonomous run playbook drives one task to a finish condition.
+
+- `pstack:correct` starts from recurring agent mistakes and encodes fixes. `pstack:no-prose` audits existing docs, rules and skills top-down and prunes prose by blinded ablation.
 
 Not in pstack:
 

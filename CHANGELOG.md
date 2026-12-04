@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.6 manual prose pruning and controlled Eval
+
+Cursor baseline: [0.15.50](https://github.com/cursor/plugins/tree/eb55343ae3a4756eb49fee9367d1e870992414b4/pstack). Related [issue #203](https://github.com/arjitj2/open-pstack/issues/203).
+
+The candidate adds manual No Prose, controlled Eval guidance and help recipes. Mandatory policy, exact routing and public interfaces remain. Cursor 0.15.51 adoption and final validation are pending; the incorporated baseline is not advanced yet. README remains unchanged.
+
 ## 1.18.5 Lean proof charts
 
 Cursor baseline: [0.15.50](https://github.com/cursor/plugins/tree/eb55343ae3a4756eb49fee9367d1e870992414b4/pstack). [PR #201](https://github.com/arjitj2/open-pstack/pull/201). Release tag `v1.18.5`.

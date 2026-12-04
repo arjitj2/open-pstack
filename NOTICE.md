@@ -23,6 +23,8 @@ Ted Mader contributed optional Sonnet, Astra, Luna, and Terra model support in [
 
 ## Port modifications
 
+- Adapted the manual No Prose workflow, controlled Eval guidance and help recipes from Cursor [`aa9d1dfe`](https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb), preserving shared host discovery, mandatory policy across arms and saved provider routing.
+
 - Adapted Lean proof charts and shared Statechart/Help guidance from Cursor [`4d5593ed`](https://github.com/cursor/plugins/commit/4d5593ed7f5d978ab643800443aad3d8c131d289) and [`eb55343a`](https://github.com/cursor/plugins/commit/eb55343ae3a4756eb49fee9367d1e870992414b4), retaining host invocation, explicit Java/TLC overrides and existing TLA+ behavior.
 
 The port changes Cursor-specific tools, paths, and harness instructions for Claude Code and Codex. The [upstream maintenance guide](https://github.com/arjitj2/open-pstack/blob/main/UPSTREAM.md#port-adaptations) describes those adaptations.
