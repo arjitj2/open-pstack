@@ -10,15 +10,17 @@ This page records the current Cursor baseline and the maintainer procedure for r
 | --- | --- |
 | Repository | `https://github.com/cursor/plugins.git` |
 | Path | `pstack/` |
-| Commit | `9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc` |
-| Upstream version | `0.15.48` |
-| open-pstack version | `1.18.4` |
+| Commit | `eb55343ae3a4756eb49fee9367d1e870992414b4` |
+| Upstream version | `0.15.50` |
+| open-pstack version | `1.18.5` |
 
 The table records the packaged version on `main` and the Cursor content it incorporates, minus the exclusions below. Detecting or reviewing a newer Cursor commit does not advance this baseline. Cursor's version identifies the imported content. The open-pstack version identifies the cross-harness package, and its numbers are independent of Cursor and Eric's port.
 
-The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ 9e278fe4](https://github.com/cursor/plugins/blob/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
+The upstream README at this baseline is [cursor/plugins `pstack/README.md` @ eb55343a](https://github.com/cursor/plugins/blob/eb55343ae3a4756eb49fee9367d1e870992414b4/pstack/README.md). [CHANGELOG.md](CHANGELOG.md) records the baseline of each release, and [NOTICE.md](NOTICE.md) records provenance.
 
 ## Upstream-only exclusions
+
+- The `4d5593ed` and `eb55343a` adaptation adds optional Lean proof charts and keeps existing TLA+ commands. Shared host invocation, callable formal handoff and explicit Java/TLC overrides remain. Lean uses the version-specific extractor and checksum-pinned compiler. Chart sizes are budgets; finding paths and marked proof structure can exceed them. Custom branch/detail views can replace default tactic text. README additions stay unapplied pending owner approval; Cursor guide and literal versions stay upstream.
 
 - The `2dd5c0cc` and `9e278fe4` Reframe changes retain manual invocation in both hosts, checked source links, raw-file grounding and ambiguity-first terminology. The shared help entry points to Reframe. Codex receives manual-only metadata, and the skill uses registered host invocation names. README additions remain unapproved outside the repository; Cursor guide and literal version changes stay upstream. Provider defaults and public interfaces remain.
 

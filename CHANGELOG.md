@@ -4,6 +4,12 @@ This file records what each version of the Open Pstack package changed. Versions
 
 Entries describe package versions. Published release checkpoints have tag links; installation follows `main` unless pinned. Validation belongs to the linked pull requests. Older reports remain available through immutable links.
 
+## 1.18.5 Lean proof charts
+
+Cursor baseline: [0.15.50](https://github.com/cursor/plugins/tree/eb55343ae3a4756eb49fee9367d1e870992414b4/pstack). [PR #201](https://github.com/arjitj2/open-pstack/pull/201). Release tag `v1.18.5`.
+
+Statechart adds optional Lean compilation, lemma and proof charts, trust findings, views and raw-tactic display. Existing TLA+ commands remain. Shared guidance preserves host invocation and explicit tool overrides. Finding paths can exceed chart budgets; custom branch views can replace default tactic text. Native and compiler-suite evidence is recorded with the issue. README remains unchanged.
+
 ## 1.18.4 adds manual Reframe
 
 Cursor baseline: [0.15.48](https://github.com/cursor/plugins/tree/9e278fe4d4ecd8bfe98b1b79bf4be662efb338cc/pstack). [PR #198](https://github.com/arjitj2/open-pstack/pull/198). Release tag `v1.18.4`.

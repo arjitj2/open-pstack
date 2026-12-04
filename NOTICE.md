@@ -23,6 +23,8 @@ Ted Mader contributed optional Sonnet, Astra, Luna, and Terra model support in [
 
 ## Port modifications
 
+- Adapted Lean proof charts and shared Statechart/Help guidance from Cursor [`4d5593ed`](https://github.com/cursor/plugins/commit/4d5593ed7f5d978ab643800443aad3d8c131d289) and [`eb55343a`](https://github.com/cursor/plugins/commit/eb55343ae3a4756eb49fee9367d1e870992414b4), retaining host invocation, explicit Java/TLC overrides and existing TLA+ behavior.
+
 The port changes Cursor-specific tools, paths, and harness instructions for Claude Code and Codex. The [upstream maintenance guide](https://github.com/arjitj2/open-pstack/blob/main/UPSTREAM.md#port-adaptations) describes those adaptations.
 
 Port-authored work includes the plugin and marketplace manifests, Codex tool mapping, native Claude agent definitions, setup and provider integrations, tests, and repository documentation. The standalone `babysit` skill is informed by Cursor's public behavior without copying its implementation or prose. The SessionStart hook is port-authored except for the attributed Superpowers launcher above. This distribution adapts Cursor's `ketchup` skill with Codex manual-invocation metadata, automated-event exclusions, and portable read-only status checks. The `in-your-own-words` and `sharpen` skills retain manual invocation in both hosts. GitHub frontier discovery adapts Cursor’s base-chain traversal with explicit repository identity, published-head checks and clear unsupported-fork failures.

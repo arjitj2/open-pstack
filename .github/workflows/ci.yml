@@ -42,9 +42,14 @@ jobs:
         run: |
           curl -fsSL --retry 3 --output "$RUNNER_TEMP/tla2tools-1.7.4.jar" https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/tla2tools.jar
           echo "936a262061c914694dfd669a543be24573c45d5aa0ff20a8b96b23d01e050e88  $RUNNER_TEMP/tla2tools-1.7.4.jar" | sha256sum --check --strict
-      - name: Test Statechart with TLC
+      - name: Fetch pinned Lean
+        run: |
+          curl -fsSL --retry 3 --output "$RUNNER_TEMP/lean-4.34.1-linux.zip" https://github.com/leanprover/lean4/releases/download/v4.34.1/lean-4.34.1-linux.zip
+          echo "3013aba02bb8bf31b1cf8c9d956d60fb95bb1c10920dfe91abcaa59cb461ddac  $RUNNER_TEMP/lean-4.34.1-linux.zip" | sha256sum --check --strict
+          unzip -q "$RUNNER_TEMP/lean-4.34.1-linux.zip" -d "$RUNNER_TEMP/lean"
+      - name: Test Statechart with TLC and Lean
         working-directory: plugins/pstack/skills/statechart/scripts
-        run: JAVA="$JAVA_HOME/bin/java" TLA2TOOLS="$RUNNER_TEMP/tla2tools-1.7.4.jar" bun run test
+        run: JAVA="$JAVA_HOME/bin/java" TLA2TOOLS="$RUNNER_TEMP/tla2tools-1.7.4.jar" LEAN_SYSROOT="$RUNNER_TEMP/lean/lean-4.34.1-linux" bun run test
       - name: Test fork maintenance
         run: python3 tests/test-fork-maintenance.py
       - name: Test session-start hook
